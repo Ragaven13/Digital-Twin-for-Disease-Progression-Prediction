@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual Environment
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+
+# Model checkpoints
+checkpoints/
+models/
+
+# Outputs
+outputs/
+
+# Processed data
+data/processed/
+
+# Raw MIMIC Data (very important)
+data/raw/
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# PyTorch
+*.pt
+*.pth
+
+# FAISS indexes
+*.index
