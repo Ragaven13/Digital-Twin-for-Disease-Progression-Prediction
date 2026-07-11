@@ -1,0 +1,14 @@
+pandas
+numpy
+pyarrow
+scikit-learn
+tqdm
+matplotlib
+seaborn
+sqlalchemy
+duckdb
+polars
+torch
+transformers
+sentence-transformers
+faiss-cpu
